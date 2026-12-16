@@ -8,7 +8,7 @@
     "email": "support@xtik.co.il"
   },
   "homepage": "https://www.xtik.co.il",
-  "repository": "https://github.com/xtik-il/xtik-connector",
+  "repository": "https://github.com/xtik-il/xtik",
   "license": "MIT",
   "keywords": ["xtik", "portfolio", "investments", "israel", "tase", "dividends", "tax", "finance", "mcp"],
   "logo": "assets/logo.png"
